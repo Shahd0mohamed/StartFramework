@@ -1,0 +1,17 @@
+.form-control:focus {
+    /* color: var(--bs-body-color); */
+    /* background-color: var(--bs-body-bg); */
+    border-color:white;
+    outline: 0;
+    /* box-shadow: 0 0 0 .25rem rgba(13,110,253,.25); */
+    box-shadow: none;
+}
+.btn:hover {
+    color: var(--bs-btn-hover-color);
+    background-color:  #1ABC9C;
+    border-color: var(--bs-btn-hover-border-color);
+}
+.py-section{
+    padding-top: 150px;
+    padding-bottom: 150px;
+}

@@ -1,0 +1,22 @@
+    .navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+        color: var(--bs-navbar-active-color);
+        background-color:  #1ABC9C;
+        width: fit-content;
+        height:fit-content;
+        border-radius: 8px;
+        
+}
+.myimage .layer {
+    height: 100%;    
+    background-color: rgba(26, 188, 156, 0.8); 
+    opacity: 0; 
+    transition: opacity 0.6s ease;
+    cursor: pointer;
+}
+
+.myimage:hover .layer {
+    opacity: 1;
+}
+.layer i{
+    font-size: 70px;
+}

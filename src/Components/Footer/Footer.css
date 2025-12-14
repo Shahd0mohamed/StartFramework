@@ -1,0 +1,10 @@
+.bg-darkblue{
+    background-color: #1A252F;
+}
+
+
+.footer-ul li{
+    width: 35px;
+    height: 35px;
+    border: 10px black;
+}
